@@ -30,6 +30,9 @@ export default defineConfig({
   description: 'How to install Spondere and work inside it.',
   // The images folder holds shots and their capture notes, not pages.
   srcExclude: ['images/**', 'README.md'],
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]
+  ],
   markdown: {
     // Raw HTML passthrough is off so that prose containing literal angle
     // brackets (Store<T>, <node-id>) renders as text rather than being parsed
