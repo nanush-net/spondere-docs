@@ -5,6 +5,13 @@
    comes from a token so nothing needs editing when the palette changes.
    ========================================================================= */
 
+/* Layout: let the nav and the side panels span the full viewport, with the
+   article column centred between them. VitePress defaults to a 1440px layout
+   box, which leaves dead margins on wide screens. */
+:root {
+  --vp-layout-max-width: 100%;
+}
+
 /* Typefaces. These are the same font files the application serves, copied from
    Spondere.Client.Web/public/fonts into Docs/public/fonts, so the manual renders
    in the real typefaces rather than platform fallbacks. Self-hosted, so the
@@ -78,10 +85,25 @@
 }
 
 /* Tables read as reference material in a manual, so give them the full width
-   rather than VitePress's content-width default. */
+   rather than VitePress's content-width default. The surfaces stay on the two
+   lowest rungs of the background ladder: rows on bg-0, header and zebra rows
+   on bg-1, rather than the default soft bg-2. */
 .vp-doc table {
   display: table;
   width: 100%;
+  background-color: var(--sp-bg-0);
+}
+
+.vp-doc th {
+  background-color: var(--sp-bg-1);
+}
+
+.vp-doc tr:nth-child(2n) {
+  background-color: var(--sp-bg-1);
+}
+
+.vp-doc tr {
+  background-color: var(--sp-bg-0);
 }
 
 .vp-doc td,

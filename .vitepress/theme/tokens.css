@@ -65,9 +65,9 @@
   --sp-danger-wash: rgba(229, 83, 75, 0.3);
 
   /* Text */
-  --sp-text: #bfbfbf;
-  --sp-text-muted: rgb(191 191 191 / 0.7);
-  --sp-text-subtle: rgb(191 191 191 / 0.55);
+  --sp-text: #d4d4d4;
+  --sp-text-muted: rgb(212 212 212 / 0.75);
+  --sp-text-subtle: rgb(212 212 212 / 0.6);
   --sp-selection: rgba(157, 189, 74, 0.24);
 
   /* Radii */
@@ -175,7 +175,7 @@
   --vp-local-search-highlight-text: var(--sp-primary-bright);
 
   /* Sidebar and nav */
-  --vp-sidebar-bg-color: var(--sp-bg-1);
+  --vp-sidebar-bg-color: var(--sp-bg-0);
   --vp-nav-bg-color: var(--sp-bg-0);
 
   /* Text selection */
