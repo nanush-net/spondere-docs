@@ -5,7 +5,7 @@ left, a centre area of tabs, and a status bar along the bottom. A side panel sit
 between the icon bar and the tabs, showing either the roster or the projects
 pane.
 
-![stream](../images/stream-viewport.png)
+![A stream tab: the header shows the stream name, instance, and project, and below it the Chat, Events, Live Graph, and Config Overrides panes.](../images/stream-viewport.png)
 
 ## The left icon bar
 
@@ -37,7 +37,7 @@ At the bottom of the bar is a circle with initials. It is a placeholder for
 account settings and does not open anything yet.
 
 The **MCP** view holds the **MCP Servers** surface, where you register external
-tool servers. See [Configure MCP servers](/how-to/configuring-mcp-servers).
+tool servers. See [Configure MCP servers](/using/configuring-mcp-servers).
 Model providers and endpoints live in **Pools**. The **Admin** view is
 currently empty.
 

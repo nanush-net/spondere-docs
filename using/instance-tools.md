@@ -34,7 +34,7 @@ The count next to the section title shows how many tools are not denied.
 
 ## Set the policy
 
-![open-instance](../images/instances.png)
+![The roster. Badge 1 marks the Instance settings gear on the Codi row, which opens the instance configuration page.](../images/instances.png)
 
 1. Open the instance's config page and expand **Tool Policy**.
 2. Set **Tool Access** for each tool. Start from Deny for anything the agent
@@ -44,10 +44,25 @@ The count next to the section title shows how many tools are not denied.
 4. Select **Save** in the page header. Tool policy changes save with the
    rest of the page.
 
-![tools-policy](../images/tools-policy.png)
+![The Tool Policy section of the instance configuration page, with the Filesystem category expanded and the Write Text File Tool Access menu open. The menu shows the three levels: Deny, HITL, and Allow. Badge 2 marks the open menu.](../images/tools-policy.png)
 
 The gate enforces the policy on every call. A denied tool is refused before
 it runs, and the refusal is recorded in the event stream.
+
+## The agent needs List path to navigate
+
+Allowing the file tools is not enough on its own. For the agent to find its
+way around the file system at all, the **List path** tool must be allowed. It
+is the tool that shows the agent what a directory contains. If List path is
+denied, the agent can only work with paths it already knows exactly; it
+cannot look around to discover what exists.
+
+![The Filesystem category in Tool Policy. The outline marks the List path row, whose Tool Access is set to Allow.](../images/list-path.png)
+
+Set **Tool Access** to **Allow** for **List path**, and consider allowing
+**Search filesystem** and **Search text** as well so the agent can find files
+by name or content. The project's file access rules still apply on top, so
+listing or searching never reaches a path the project denies.
 
 ## Streams can narrow the policy
 
@@ -67,7 +82,7 @@ A tool can be allowed in the tool policy and still be refused by the file
 access rules. See [Set up a project](/using/projects) for the file side.
 
 MCP tools that carry a **Path** parameter participate in the same file access rules, but only if the parameter is mapped. See [Configure MCP
-servers](/how-to/configuring-mcp-servers) for how to map a parameter.
+servers](/using/configuring-mcp-servers) for how to map a parameter.
 
 ## Built-in tools
 

@@ -29,7 +29,13 @@ If a provider tells you to run `npx` or `uvx` with a package name, that is a
 Stdio server. If a provider gives you a URL like `https://...`, that is an
 HTTP server.
 
+The Transport dropdown on the server form lists both options.
+
+![The Transport dropdown on the new server form, showing Stdio and HTTP.](../images/mcp-transport-dropdown.png)
+
 ## Add a Stdio server
+
+![The New MCP Server form. Badge 1 marks the Add Server button, badge 2 the Name field, badge 3 the Transport dropdown, badge 4 the Startup Config field, and badge 5, in green, the Save button.](../images/mcp-add-server.png)
 
 1. Open the **MCP** view from the left icon bar, then select **Add Server**.
 2. Give it a name.

@@ -15,7 +15,8 @@ Spondere is an open-source unified platform for building, using, and managing AI
 - [Getting around the interface](https://spondere.net/using/interface-tour)
 - [Set up a project](https://spondere.net/using/projects)
 - [Authoring docs](https://spondere.net/authoring/) - file formats, node and type catalogs, graph rules
-- [How-to guides](https://spondere.net/how-to/) - add a node, add a graph type, configure MCP servers
+- [Configure MCP servers](https://spondere.net/using/configuring-mcp-servers)
+- [How-to guides](https://spondere.net/how-to/) - add a node, add a graph type
 
 ## Building the site
 

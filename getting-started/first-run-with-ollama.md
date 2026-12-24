@@ -51,6 +51,8 @@ You are signed in and the workspace opens.
 4. Find the **Shared Providers** pool. Expand the **Ollama Cloud** entry.
 5. Paste the key into the **API key** box. Select **Save**.
 
+![Pools tab with the Ollama Cloud provider open. The numbered badges match steps 3, 4 and 5: open Pools, expand Shared Providers, then paste the key into the API key box and select Save.](../images/ollama-cloud-provider.png)
+
 Done. The instances already ship with Inkling 2 Small on Ollama Cloud.
 
 ### Option B: Local Ollama
@@ -87,10 +89,20 @@ local Ollama, or a different model on Ollama Cloud.
    appears in the list. Through your signed-in local Ollama, cloud models
    carry a `:cloud` suffix. Direct Ollama Cloud ids carry no suffix.
 6. Select **Add entry**.
-7. Open the instance's configuration page. Use the gear icon on the
-   instance row in the roster.
-8. In the **Inference** section, open the model picker and pick your model.
+
+![New model entry in Shared Models. The numbered badges match steps 3 to 6: pick the Provider, set the Entry id and Display name, set the Provider model id, then Add entry.](../images/new-model-entry.png)
+
+7. Open the instance's configuration page. Hover over the instance's row in
+   the roster, then select **Instance settings** (the gear icon). The
+   configuration opens in its own **Config:** tab named after the instance.
+
+![Opening the instance configuration from the roster. Badge 7 marks the Instance settings gear; the highlighted tab is the instance's configuration tab.](../images/open-instance-config.png)
+
+8. In the **Build Inference Request** section, open the model picker and
+   pick your model.
 9. Select **Save**.
+
+![Model picker on the instance configuration page. Badge 8 marks the model picker in the Build Inference Request section, badge 9 the Save button.](../images/model-picker.png)
 
 The **Endpoint** field already binds to the shipped chat completions
 endpoint. Leave it.

@@ -142,7 +142,7 @@ Pairing is how the client learns to trust the server. The server's certificate
 is self-signed, so your browser and your operating system will not vouch for
 it, and the client will not send credentials to a server it cannot verify.
 
-![Pairing screen](../images/pairing.png)
+![The pairing screen. Badge 1 marks the Pairing token field, where you paste the token from the server terminal. Badge 2 marks the Pair button, which completes the pairing.](../images/pairing.png)
 
 1. In the pairing screen, paste the token you copied from the server terminal
    into the **Pairing token** field.
@@ -181,14 +181,18 @@ key from it to protect the credentials stored on this machine, and the server
 keeps a verifier rather than the password itself. This form is the only place
 your password exists in the browser. It is sent once and not kept there.
 
-![](../images/user-creation.png)
+![The account creation screen. Fill in Name, Email and Password, then select Create account.](../images/user-creation.png)
 
 ### Sign in on later runs
 
-1. Open `http://localhost:9191` (or `http://localhost:10091` if you are
-   running from source)
-2. Enter your email and password.
+Open `http://localhost:9191` (or `http://localhost:10091` if you are running
+from source).
+
+1. Enter your **Email**.
+2. Enter your **Password**.
 3. Select **Sign in**.
+
+![The login screen. Badge 1 marks the Email field, badge 2 the Password field, and badge 3 the Sign in button.](../images/login.png)
 
 The workspace opens.
 

@@ -6,7 +6,7 @@ project and setting its file access rules.
 
 ## Create a project
 
-![create-project](../images/create-project.png)
+![The Projects panel. Badge 2 marks the plus button in the panel header, which creates a project.](../images/create-project.png)
 
 1. Open the **Projects** panel from the left icon bar.
 2. Select the **plus** button in the panel header.
@@ -15,12 +15,12 @@ project and setting its file access rules.
 The first project is created for you when you sign up and is pinned to the top
 of the panel with a **default** marker. Other projects are listed and ordered by name. Select a project row to expand it and see the Instances and streams associated with it.
 
-Click the gear icon on a project row to open the project's page.
+Select the gear icon on a project row to open the project's page.
 
 The page holds the project's name, its archive action, its file access rules, and its
-streams. you can double-click the name to rename it.
+streams. You can double-click the name to rename it.
 
-![open-project](../images/open-project.png)
+![The project page: the project name, the Archive action, the File Access section with the rules table, and the Streams section.](../images/open-project.png)
 
 ## File access
 
@@ -33,7 +33,7 @@ apply to every stream in the project.
 
 ### Add a root path
 
-![add-path](../images/set-paths.png)
+![The File Access section of the project page. Badge 2 marks the Add Root Path button.](../images/set-paths.png)
 
 1. On the project's page, expand **File Access**.
 2. Select **Add Root Path**.
@@ -44,14 +44,21 @@ apply to every stream in the project.
 
 ### Edit the rules
 
-![set-path-rules](../images/paths-rules.png)
+![The File Access rules. The outlined cells are the read and write dropdowns for one rule; selecting a cell sets that level for the path.](../images/paths-rules.png)
 
 - Select a cell to change its level. Setting a cell on a row with no rule
   creates one.
 - Tick **sub** to extend a rule to the whole subtree.
 - Clear a row to drop its rule and go back to inherited.
-- If you deny a folder that has more permissive rules under it, Spondere asks
-  whether to clear those rules too, so the denial is not silently undercut.
+Each cell offers the same three levels:
+
+| Level | What it means |
+| ----- | ------------- |
+| **Allow** | The agent may read or write that path without asking. |
+| **Deny** | The agent may never touch that path. |
+| **HITL** | The agent asks you first. Every access to that path is held until you approve it, so nothing runs until a human says yes. HITL stands for human in the loop. |
+
+If you are unsure, start with HITL. You will see every file the agent wants to touch and can approve or refuse each one.
 
 Write implies read. Setting write to a level pulls read up to match if read
 was lower, and lowering read below write pulls write down with it. You cannot
@@ -73,5 +80,3 @@ in the event stream.
 Select **Archive** on the project's page. The project's streams and their
 event tapes move to the archive folder. Nothing is deleted. Archiving is
 refused while any of the project's streams are running.
-
-#

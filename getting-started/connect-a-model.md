@@ -158,19 +158,21 @@ scopes, the entry saves and then fails when the run resolves it.
 
 ## Select the model and the endpoint on the instance
 
-![instances](../images/instances.png)
+![Hovering an instance's row in the roster to reveal the row actions. Badge 1 marks the Instance settings gear, which opens the instance's configuration tab.](../images/instances.png)
 
-1. Open the instance's configuration page. From the roster clicking the gear icon
-   on the instance row, or the sidebar in the instances viewport.
-2. Find the model field. On the shipped archetypes the model and endpoint
-   fields sit in the **Inference** section of the instance configuration page.
+1. Open the instance's configuration page. Hover over the instance's row in the
+   roster, then select **Instance settings** (the gear icon). The configuration
+   opens in its own **Config:** tab named after the instance.
+2. Find the **Build Inference Request** section. On the shipped archetypes the
+   model and endpoint fields sit in that section of the instance configuration
+   page.
 3. Open the model picker and choose the model entry you created.
 4. Find the endpoint field and choose the endpoint entry you created. The endpoint
    is a per-graph binding on the request builder - it is not part of the model -
    so it is chosen here, the same place the model is.
 5. Select **Save** in the page header.
 
-![instance-config](../images/instance-config.png)
+![The instance configuration page. Badge 2 marks the Build Inference Request section, badge 3 the model picker, badge 4 the endpoint picker and badge 5 the Save button.](../images/instance-config.png)
 
 The unsaved dot on the tab clears, and the instance now dispatches with that
 model through that endpoint.
