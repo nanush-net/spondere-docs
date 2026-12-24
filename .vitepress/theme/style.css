@@ -156,3 +156,65 @@
 /* What happens after a step is written as an ordinary paragraph directly under
    the step list, in the same voice as the rest of the page. No label, no rule,
    no decoration - the position after the list is what marks it as the outcome. */
+
+/* Content images open in a lightbox: click (or Enter/Space with the image
+   focused) to view the image full-screen, Escape, the backdrop, or the X
+   button closes it. Images are buttons to the keyboard, so they carry a
+   visible focus ring. */
+.vp-doc img.vp-lightbox-trigger {
+  cursor: zoom-in;
+}
+
+.vp-doc img.vp-lightbox-trigger:focus-visible {
+  outline: 2px solid var(--sp-primary);
+  outline-offset: 2px;
+  border-radius: var(--sp-radius-s);
+}
+
+.vp-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  background: rgba(0, 0, 0, 0.85);
+  cursor: zoom-out;
+}
+
+.vp-lightbox__img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border: 1px solid var(--sp-hairline-strong);
+  border-radius: var(--sp-radius-l);
+  background: var(--sp-bg-1);
+  cursor: default;
+}
+
+.vp-lightbox__close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--sp-hairline-strong);
+  background: var(--sp-bg-2);
+  color: var(--sp-text);
+  cursor: pointer;
+}
+
+.vp-lightbox__close:hover {
+  background: var(--sp-bg-3);
+  color: #ffffff;
+}
+
+.vp-lightbox__close:focus-visible {
+  outline: 2px solid var(--sp-primary);
+  outline-offset: 2px;
+}
