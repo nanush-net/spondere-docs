@@ -75,7 +75,9 @@ export default defineConfig({
           { text: 'Getting around the interface', link: '/using/interface-tour' },
           { text: 'Set up a project', link: '/using/projects' },
           { text: 'Set up tools on an instance', link: '/using/instance-tools' },
-          { text: 'Configure MCP servers', link: '/using/configuring-mcp-servers' }
+          { text: 'Configure MCP servers', link: '/using/configuring-mcp-servers' },
+          { text: 'Create and run an instance', link: '/using/create-and-run-an-instance' },
+          { text: 'The archetype editor', link: '/using/archetype-editor' }
         ]
       },
       {
